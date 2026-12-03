@@ -73,6 +73,7 @@
   programs.bash.shellAliases = {
   upgrade = "cd /home/borko/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch /home/borko/.local/share/nixos-last-upgrade";
   komitpush = "git -C /home/borko/.nixos-config commit -am \"flake update $(date +%Y%m%d%H%M)\" && git -C /home/borko/.nixos-config push";
+  flakes = "sudo nano /home/borko/.nixos-config/flake.nix";
   };
 
   #=========================================================
