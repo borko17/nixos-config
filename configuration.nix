@@ -68,6 +68,13 @@
 
 
   #=========================================================
+  #     Aliasi
+  #=========================================================
+  programs.bash.shellAliases = {
+  upgrade = "cd /home/borko/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch /home/borko/.local/share/nixos-last-upgrade";
+  };
+
+  #=========================================================
   #     Fontovi
   #=========================================================
   fonts.packages = with pkgs; [
