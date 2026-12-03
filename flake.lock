@@ -79,11 +79,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796280778,
-        "narHash": "sha256-MlhEciQU2ahyP6bwf48wU0Nc3uaN19rcx1taC0Q/DUs=",
+        "lastModified": 1796310546,
+        "narHash": "sha256-bXIDqPDuGxLe+3dcSBiz2xMbq/W0Fki2YLX+tFiBkSE=",
         "owner": "DanielTallon",
         "repo": "nix-packages",
-        "rev": "9c99228bf4cca745d6951be2d7cdde313d45c6a3",
+        "rev": "2faa72045bfa45bd4d63fc8b0f1257b99696ffb7",
         "type": "github"
       },
       "original": {
