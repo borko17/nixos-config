@@ -71,9 +71,17 @@
   #     Aliasi
   #=========================================================
   programs.bash.shellAliases = {
+  edit = "sudo nano /home/borko/.nixos-config/configuration.nix";
   switch = "cd /home/borko/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch /home/borko/.local/share/nixos-last-upgrade";
   push = "git -C /home/borko/.nixos-config commit -am \"flake update $(date +%Y%m%d%H%M)\" && git -C /home/borko/.nixos-config push";
-  flakes = "sudo nano /home/borko/.nixos-config/flake.nix";
+  flake = "sudo nano /home/borko/.nixos-config/flake.nix";
+  module = "cd /home/borko/.nixos-config/modules && ls";
+  garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
+  ver = "DEBUG_NOTIFY=1 bash ~/.local/bin/nixos_check_notify.sh";
+  c = "clear";
+  sn = "shutdown now";
+  ins = "nix-shell -p";
+  nano = "sudo nano";
   };
 
   #=========================================================
