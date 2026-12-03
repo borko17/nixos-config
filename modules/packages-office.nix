@@ -12,7 +12,7 @@
   ## Bilješke / Organizacija
   ## ======================
     affine                  # Zamjena za Obsidian
-    calibre
+    #calibre
 
   ## ======================
   ## Arhiviranje / fajlovi
