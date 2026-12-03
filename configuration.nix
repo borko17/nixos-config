@@ -31,7 +31,7 @@
     ./modules/nix-command.nix
     ./modules/virt-manager.nix
     ./modules/printing.nix
-    ./modules/clamav.nix   
+    #./modules/clamav.nix   
 
     # --- Paketi (po kategorijama) ---
     #./modules/packages-gnome.nix
