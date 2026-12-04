@@ -74,6 +74,7 @@
   edit = "sudo nano /home/borko/.nixos-config/configuration.nix";
   switch = "cd /home/borko/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch /home/borko/.local/share/nixos-last-upgrade";
   push = "git -C /home/borko/.nixos-config commit -am \"flake update $(date +%Y%m%d%H%M)\" && git -C /home/borko/.nixos-config push";
+  update = "cd ~/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch ~/.local/share/nixos-last-upgrade && push";
   flake = "sudo nano /home/borko/.nixos-config/flake.nix";
   module = "cd /home/borko/.nixos-config/modules && ls";
   garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
