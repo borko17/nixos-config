@@ -83,6 +83,9 @@
   sn = "shutdown now";
   ins = "nix-shell -p";
   nano = "sudo nano";
+  zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
+  zr-provera = "restic -r rclone:proton:zive-reci check";
+  ba = "nano ~/.bashrc";
   };
 
   #=========================================================

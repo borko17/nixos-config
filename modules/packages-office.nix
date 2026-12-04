@@ -11,7 +11,7 @@
   ## ======================
   ## Bilješke / Organizacija
   ## ======================
-    affine                  # Zamjena za Obsidian
+    #affine                  # Zamjena za Obsidian
     #calibre
 
   ## ======================
@@ -24,6 +24,7 @@
   ## ======================
     ocs-url                 # Open Collaboration System (DE store)
     qbittorrent             # BitTorrent client
+    rclone restic           # Potrebno za automatski Google backup
 
   ## ======================
   ## Skeniranje
