@@ -75,7 +75,7 @@
   push = "git -C /home/borko/.nixos-config add -A && git -C /home/borko/.nixos-config commit -m \"flake update $(date +%Y%m%d%H%M)\"; git -C /home/borko/.nixos-config push";
   update = "switch && push";
   flake = "sudo nano /home/borko/.nixos-config/flake.nix";
-  module = "cd /home/borko/.nixos-config/modules && ls";
+  modules = "cd /home/borko/.nixos-config/modules && ls";
   garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
   ver = "DEBUG_NOTIFY=1 bash ~/.local/bin/nixos_check_notify.sh";
   c = "clear";
