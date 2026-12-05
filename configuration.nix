@@ -84,8 +84,11 @@
   nano = "sudo nano";
   zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
   zr-check = "restic -r rclone:proton:zive-reci check";
-  ba = "nano ~/.bashrc";
-  };
+  backup = "restic -r rclone:proton:nixos -o rclone.connections=2 backup 
+  \"/home/borko/Documents/Obsidian Vault\" 
+  \"/home/borko/.local/bin\"
+  \"/home/borko/.config/fastfetch\"";
+};
 
   #=========================================================
   #     Fontovi
