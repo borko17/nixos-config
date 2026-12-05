@@ -34,7 +34,6 @@
     #./modules/clamav.nix   
 
     # --- Paketi (po kategorijama) ---
-    #./modules/packages-gnome.nix
     ./modules/packages-cli.nix
     ./modules/packages-kde.nix
     ./modules/packages-multimedia.nix
@@ -84,7 +83,7 @@
   ins = "nix-shell -p";
   nano = "sudo nano";
   zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
-  zr-provera = "restic -r rclone:proton:zive-reci check";
+  zr-check = "restic -r rclone:proton:zive-reci check";
   ba = "nano ~/.bashrc";
   };
 
