@@ -34,6 +34,7 @@
     ./modules/nix-command.nix
     ./modules/virt-manager.nix
     ./modules/printing.nix
+    ./modules/flakes.nix
     #./modules/clamav.nix   
 
     # --- Paketi (po kategorijama) ---
@@ -65,8 +66,8 @@
     #./modules/auto-cpufreq.nix
     #./modules/thermald.nix
 
-
     ];
+
 
   # Enable networking
   networking.networkmanager.enable = true;
