@@ -1,0 +1,27 @@
+
+{ config, pkgs, lib, ... }:
+{
+
+  #=========================================================
+  #     Aliasi
+  #=========================================================
+  programs.bash.shellAliases = {
+  edit = "sudo nano /home/borko/.nixos-config/configuration.nix";
+  switch = "(cd ~/.nixos-config && git add -A && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch ~/.local/share/nixos-last-upgrade)";
+  push = "git -C /home/borko/.nixos-config add -A && git -C /home/borko/.nixos-config commit -m \"flake update $(date +%Y%m%d%H%M)\"; git -C /home/borko/.nixos-config push";
+  update = "switch && push";
+  flake = "sudo nano /home/borko/.nixos-config/flake.nix";
+  modules = "cd /home/borko/.nixos-config/modules && ls";
+  garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
+  ver = "DEBUG_NOTIFY=1 bash ~/.local/bin/nixos_check_notify.sh";
+  c = "clear";
+  sn = "shutdown now";
+  ins = "nix-shell -p";
+  nano = "sudo nano";
+  zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
+  zr-check = "restic -r rclone:proton:zive-reci check";
+  backup = "restic -r rclone:proton:nixos -o rclone.connections=2 backup \"/home/borko/Documents/Obsidian Vault\" \"/home/borko/.local/bin\" \"/home/borko/.config/fastfetch\"";
+};
+
+
+}

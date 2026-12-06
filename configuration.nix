@@ -10,6 +10,7 @@
     # --- Hardver
     ./hardware-configuration.nix
     ./modules/kernel-configuration.nix
+    ./modules/kernel.nix   
 
     # --- Boot
     #./modules/boot_default.nix
@@ -17,8 +18,9 @@
     ./modules/plymouth.nix
 
     # --- Skripte
+    ./modules/alias.nix
     ./modules/dirty.nix
-
+    
     # --- on/off
     ./modules/sound.nix   # ako se isključi, nema zvuka 
     ./modules/no-sudo.nix
@@ -27,6 +29,7 @@
     ./modules/automatic-login.nix
     ./modules/bluetooth.nix
     ./modules/enable-flatpak.nix
+    ./modules/fonts.nix
     ./modules/unfree-packages.nix
     ./modules/nix-command.nix
     ./modules/virt-manager.nix
@@ -64,51 +67,6 @@
 
 
     ];
-
-
-  #=========================================================
-  #     Aliasi
-  #=========================================================
-  programs.bash.shellAliases = {
-  edit = "sudo nano /home/borko/.nixos-config/configuration.nix";
-  switch = "(cd ~/.nixos-config && nix flake update && sudo nixos-rebuild switch --flake .#nixos && touch /home/borko/.local/share/nixos-last-upgrade)";
-  push = "git -C /home/borko/.nixos-config add -A && git -C /home/borko/.nixos-config commit -m \"flake update $(date +%Y%m%d%H%M)\"; git -C /home/borko/.nixos-config push";
-  update = "switch && push";
-  flake = "sudo nano /home/borko/.nixos-config/flake.nix";
-  modules = "cd /home/borko/.nixos-config/modules && ls";
-  garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
-  ver = "DEBUG_NOTIFY=1 bash ~/.local/bin/nixos_check_notify.sh";
-  c = "clear";
-  sn = "shutdown now";
-  ins = "nix-shell -p";
-  nano = "sudo nano";
-  zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
-  zr-check = "restic -r rclone:proton:zive-reci check";
-  backup = "restic -r rclone:proton:nixos -o rclone.connections=2 backup \"/home/borko/Documents/Obsidian Vault\" \"/home/borko/.local/bin\" \"/home/borko/.config/fastfetch\"";
-};
-
-  #=========================================================
-  #     Fontovi
-  #=========================================================
-  fonts.packages = with pkgs; [
-  nerd-fonts.jetbrains-mono
-  nerd-fonts.droid-sans-mono
-  noto-fonts
-  # druge opcije: nerd-fonts.fira-code, nerd-fonts.hack, nerd-fonts.meslo-lg, nerd-fonts.symbols-only
-  ];
-
-
-  #=========================================================
-  #     Izbor kernela
-  #=========================================================
-  boot.kernelPackages = pkgs.linuxPackages;
-  #boot.kernelPackages = pkgs.linuxPackages_6_12;
-  #boot.kernelPackages = pkgs.linuxPackages_xanmod_stable;
-  #boot.kernelPackages = pkgs.linuxPackages_latest;
-  #boot.kernelPackages = pkgs.linuxPackages_zen;
-  #boot.kernelPackages = pkgs.linuxPackages_lqx;
-  #boot.kernelPackages = pkgs.linuxPackages_xanmod;
-
 
   # Enable networking
   networking.networkmanager.enable = true;
