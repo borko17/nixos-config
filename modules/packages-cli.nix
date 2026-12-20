@@ -5,7 +5,7 @@
   ## ======================
   ## Sistem alati / CLI alati
   ## ======================
-    vim  # (Vim editor). Nano je već instaliran kao podrazumjevani.
+    vim                # (Vim editor). Nano je već instaliran kao podrazumjevani.
     bash
     fastfetch          # info o sistemu
     fortune
