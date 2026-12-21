@@ -20,7 +20,8 @@
   nano = "sudo nano";
   zr = "restic -r rclone:proton:zive-reci -o rclone.connections=2 backup \"/home/borko/Pictures/Живе Речи\"";
   zr-check = "restic -r rclone:proton:zive-reci check";
-  backup = "restic -r rclone:proton:nixos -o rclone.connections=2 backup \"/home/borko/Documents/Obsidian Vault\" \"/home/borko/.local/bin\" \"/home/borko/.config/fastfetch\" \"/home/borko/.config/systemd\" --files-from ~/.config/scripts/plasma-backup.list -v";
+  backup = "restic -r rclone:proton:nixos -o rclone.connections=2 backup \"/home/borko/Documents/Obsidian Vault\" \"/home/borko/.local/bin\" \"/home/borko/.config/fastfetch\" \"/home/borko/.config/systemd\"";
+  kde = "restic -r rclone:proton:kde -o rclone.connections=2 backup -v /home/borko/.config/plasma-org.kde.plasma.desktop-appletsrc /home/borko/.config/plasmashellrc /home/borko/.config/plasmarc /home/borko/.config/kdeglobals /home/borko/.config/kdedefaults /home/borko/.config/plasma-workspace /home/borko/.local/share/plasma";
 };
 
 
