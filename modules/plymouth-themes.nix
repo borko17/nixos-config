@@ -351,7 +351,7 @@ let
     # "tomorrow-night"
     # "tomorrow"
     # "tube"
-    # "twilight"
+     "twilight"
     # "unikitty-dark"
     # "unikitty-light"
     # "unikitty-reversible"
@@ -384,10 +384,15 @@ in
 {
   boot.plymouth = {
     enable = true;
+   #theme = "nixos-chase";
     theme = "nixos-chase-glitch";
     themePackages = [
       (nixPackages.plymouth-nixos-chase-glitch.override {
-        settings = { glitch = 2; inherit scheme; height = 400; };
+        settings = { 
+          glitch = 2; 
+          inherit scheme; 
+          height = 400; 
+        };
       })
     ];
   };
