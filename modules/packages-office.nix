@@ -24,7 +24,8 @@
   ## ======================
     ocs-url                 # Open Collaboration System (DE store)
     qbittorrent             # BitTorrent client
-    rclone restic           # Potrebno za automatski Google backup
+    rclone                  # Potrebno za automatski Google backup
+    restic                  # Potrebno za automatski Google backup
 
   ## ======================
   ## Skeniranje

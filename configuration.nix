@@ -21,6 +21,10 @@
     ./modules/alias.nix
     ./modules/dirty.nix
     
+    # --- Moduli sa githuba
+    #./modules/nixos-manager.nix
+    ./modules/plymouth-themes.nix
+
     # --- on/off
     ./modules/sound.nix   # ako se isključi, nema zvuka 
     ./modules/no-sudo.nix
