@@ -22,7 +22,7 @@
     ./modules/dirty.nix
     
     # --- Moduli sa githuba
-    #./modules/nixos-manager.nix      # github:icefirex/nixos-manager
+    ./modules/nixos-manager.nix      # github:icefirex/nixos-manager
     ./modules/plymouth-themes.nix    # github:DanielTallon/nix-packages
 
     # --- on/off
