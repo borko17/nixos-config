@@ -22,7 +22,7 @@
     ./modules/dirty.nix
     
     # --- Moduli sa githuba
-    ./modules/nixos-manager.nix      # github:icefirex/nixos-manager
+    #./modules/nixos-manager.nix      # github:icefirex/nixos-manager
     ./modules/plymouth-themes.nix    # github:DanielTallon/nix-packages
 
     # --- on/off
@@ -39,7 +39,7 @@
     ./modules/virt-manager.nix
     ./modules/printing.nix
     ./modules/flakes.nix
-    #./modules/clamav.nix   
+    ./modules/clamav.nix   
 
     # --- Paketi (po kategorijama) ---
     ./modules/packages-cli.nix

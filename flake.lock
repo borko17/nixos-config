@@ -109,24 +109,6 @@
         "type": "github"
       }
     },
-    "nixos-manager": {
-      "inputs": {
-        "nixpkgs": "nixpkgs_2"
-      },
-      "locked": {
-        "lastModified": 1790632098,
-        "narHash": "sha256-lqxG7G/uLymjEd9XznDNUzKjCiwDVWsSbzf55ODvLKA=",
-        "owner": "icefirex",
-        "repo": "nixos-manager",
-        "rev": "a4a8bf3130e2c0c28117f3d5c9d2806ba532045c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "icefirex",
-        "repo": "nixos-manager",
-        "type": "github"
-      }
-    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796208495,
@@ -144,22 +126,6 @@
       }
     },
     "nixpkgs_2": {
-      "locked": {
-        "lastModified": 1780749050,
-        "narHash": "sha256-3av0pIjlOWQ6rDbNOmpUSvbNnJkGORQKKjb4LtCZsIY=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "a799d3e3886da994fa307f817a6bc705ae538eeb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_3": {
       "locked": {
         "lastModified": 1797808816,
         "narHash": "sha256-vJFigjmXHH8iHNqF5rExgZeRZktXNgyxaGLo+jFnY28=",
@@ -201,8 +167,7 @@
       "inputs": {
         "lanzaboote": "lanzaboote",
         "nix-packages": "nix-packages",
-        "nixos-manager": "nixos-manager",
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_2"
       }
     },
     "rust-overlay": {
