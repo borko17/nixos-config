@@ -13,7 +13,7 @@
   update = "switch && push";
   flake = "sudo nano /home/borko/.nixos-config/flake.nix";
   modules = "cd /home/borko/.nixos-config/modules && ls";
-  garbage = "sudo nh clean all && sudo nix-collect-garbage -d && switch";
+  garbage = "sudo nh clean all && sudo nix-collect-garbage -d && rebuild";
   ver = "DEBUG_NOTIFY=1 bash ~/.local/bin/nixos_check_notify.sh";
   c = "clear";
   sn = "shutdown now";
