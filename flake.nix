@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-    lanzaboote.url = "github:nix-community/lanzaboote/v1.2.0";
+    lanzaboote.url = "github:nix-community/lanzaboote";
     lanzaboote.inputs.nixpkgs.follows = "nixpkgs";
     ### --- Github
     nix-packages.url = "github:DanielTallon/nix-packages"; # plymouth-themes
