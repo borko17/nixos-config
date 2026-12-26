@@ -6,7 +6,7 @@
   ## Kancelarija
   ## ======================
     libreoffice             # private, free and open source office suite
-    onlyoffice-desktopeditors
+   # onlyoffice-desktopeditors
 
   ## ======================
   ## Bilješke / Organizacija
