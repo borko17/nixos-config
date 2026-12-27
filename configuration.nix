@@ -22,8 +22,8 @@
     ./modules/dirty.nix
     
     # --- Moduli sa githuba
-    ./modules/nixos-manager.nix      # github:icefirex/nixos-manager
-    ./modules/plymouth-themes.nix    # github:DanielTallon/nix-packages
+    ./modules/gh-nixos-manager.nix      # github:icefirex/nixos-manager
+    ./modules/gh-plymouth-themes.nix    # github:DanielTallon/nix-packages
 
     # --- on/off
     ./modules/sound.nix   # ako se isključi, nema zvuka 
