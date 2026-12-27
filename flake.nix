@@ -6,8 +6,7 @@
     lanzaboote.url = "github:nix-community/lanzaboote";
     lanzaboote.inputs.nixpkgs.follows = "nixpkgs";
     ### --- Github
-    nix-packages.url = "github:DanielTallon/nix-packages"; # plymouth-themes
-    nixos-manager.url = "github:icefirex/nixos-manager";   # nixos-manager
+    nix-packages.url = "github:DanielTallon/nix-packages"; # plymouth-theme
   };
 
   outputs = { self, nixpkgs, lanzaboote, ... }@inputs: {
