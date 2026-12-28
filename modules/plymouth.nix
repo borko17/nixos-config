@@ -10,5 +10,5 @@
 
   boot.kernelParams = [ "quiet" "rd.systemd.show_status=false" "rd.udev.log_level=3" ];
   boot.consoleLogLevel = 0;
-  systemd.services.plymouth-quit.serviceConfig.ExecStartPre = "${pkgs.coreutils}/bin/sleep 3";
+  systemd.services.plymouth-quit.serviceConfig.ExecStartPre = "${pkgs.coreutils}/bin/sleep 4";
 }
